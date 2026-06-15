@@ -1,0 +1,4 @@
+2026-06-16 01:17:57,739 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-16 01:18:10,317 - INFO - Deposit successful: +100000000 VND. Current Balance: 100000000
+2026-06-16 01:18:33,917 - INFO - Transfer successful: -500000 VND to 0794297775. Current Balance: 99500000
+2026-06-16 01:18:58,621 - INFO - System shutdown
